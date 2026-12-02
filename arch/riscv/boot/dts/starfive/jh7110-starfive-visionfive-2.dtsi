@@ -100,6 +100,10 @@
 	};
 };
 
+&gmac0 {
+	status = "okay";
+};
+
 &gmac1 {
 	phy-handle = <&phy1>;
 	phy-mode = "rgmii-id";
@@ -267,6 +271,10 @@
 	pinctrl-names = "default";
 	pinctrl-0 = <&i2stx1_pins>;
 	status = "disabled";
+};
+
+&i2c0 {
+	status = "okay";
 };
 
 &mmc0 {
@@ -623,4 +631,15 @@
 			};
 		};
 	};
+};
+&pwm {
+	status = "okay";
+};
+
+&pwmdac {
+	status = "okay";
+};
+
+&spi0 {
+	status = "okay";
 };
