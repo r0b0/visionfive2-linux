@@ -2,18 +2,18 @@ Origin: Robert T
 Label: visionfive2-linux
 Suite: stable
 Codename: trixie
-Date: Sat, 19 Dec 2026 17:49:07 UTC
+Date: Wed, 30 Dec 2026 21:10:47 UTC
 Architectures: riscv64
 Components: main
 MD5Sum:
- 12fc03e78493f2be850dac0137d47668 6828 main/binary-riscv64/Packages
- 4e486f1d21a68cccd3191226f7b952b0 1845 main/binary-riscv64/Packages.gz
+ c73ed00b2c9136a34865881020b209f2 8273 main/binary-riscv64/Packages
+ 91f376a6b4e5590c6240ab0240050b50 2095 main/binary-riscv64/Packages.gz
  d6a85bdd87debe11f5c42fd11a9319e8 96 main/binary-riscv64/Release
 SHA1:
- 6fa1bbf52e6d51ee23c2ee0d48983ac17f2adfe7 6828 main/binary-riscv64/Packages
- 9e5084e478d815462b5bd8b5e181c0e045e79e50 1845 main/binary-riscv64/Packages.gz
+ 14dcb83d887555d2661eaba1754dd3ce6431d32d 8273 main/binary-riscv64/Packages
+ 87b8b1007e60d56136c8acbccd898da47bcaf02f 2095 main/binary-riscv64/Packages.gz
  28306077d26150cad62a53b0f272dc12b2b42554 96 main/binary-riscv64/Release
 SHA256:
- 6c9c7e3f025a382802db2f6f963fe3417f2a4943a230a51c9106e8b766de7c58 6828 main/binary-riscv64/Packages
- 9fa30ce151d663f1f70f66b5f84d37e39cafe45107491ab75497186d37441101 1845 main/binary-riscv64/Packages.gz
+ 0b9c89e35342efc8028eb3846b098a08b961fde8da862b85bed6e00aaffb9334 8273 main/binary-riscv64/Packages
+ fdf85c0c8fca21047958f696b6f74e88e5736fd0a8c05394c0123a4d6070a5c3 2095 main/binary-riscv64/Packages.gz
  20e4ed5ba0298a957d958d805f012a0f914cd964e559a26df5a227cdf62668ab 96 main/binary-riscv64/Release

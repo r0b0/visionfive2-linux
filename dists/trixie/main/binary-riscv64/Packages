@@ -55,23 +55,42 @@ Description: Linux kernel headers for 6.12.123-r0b0 on riscv64
  .
  This is useful for people who need to build external modules
 
+Package: linux-headers-6.12.124-r0b0
+Source: linux-upstream
+Version: 6.12.124-00228-gb615127bed80-80
+Architecture: riscv64
+Maintainer: user <Robert T <trebula@gmail.com>>
+Installed-Size: 48936
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-6.12.124-r0b0_6.12.124-00228-gb615127bed80-80_riscv64.deb
+Size: 8253600
+SHA256: 912dfefe1ecd9a4c45b468cf08f23d60e3520d83eac02fa739b7d546dba62f7e
+SHA1: 7b7c1d210caad616d73cc7f134e3c58f55fb255e
+MD5sum: 31ca490d5e2ae2400d1dcafa4677433d
+Description: Linux kernel headers for 6.12.124-r0b0 on riscv64
+ This package provides kernel header files for 6.12.124-r0b0 on riscv64
+ .
+ This is useful for people who need to build external modules
+
 Package: linux-headers-riscv64
 Source: linux
-Version: 6.12.123-00227-gd5a66cae3b28-78
+Version: 6.12.124-00228-gb615127bed80-80
 Architecture: all
 Maintainer: Robert T <trebula@gmail.com>
 Installed-Size: 9
-Depends: linux-headers-6.12.123-r0b0 (= 6.12.123-00227-gd5a66cae3b28-78)
+Depends: linux-headers-6.12.124-r0b0 (= 6.12.124-00228-gb615127bed80-80)
 Provides: linux-headers-generic
 Multi-Arch: foreign
 Homepage: https://github.com/r0b0/visionfive2-linux
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux/linux-headers-riscv64_6.12.123-00227-gd5a66cae3b28-78_all.deb
+Filename: pool/main/l/linux/linux-headers-riscv64_6.12.124-00228-gb615127bed80-80_all.deb
 Size: 2544
-SHA256: aee97f62c11d1c63ecc83e471bb4f3390b59fca81f7c2c350449bef33e7cbed8
-SHA1: 56aa5404d35723b1d67ca24f3fe249b8e5dcb9a7
-MD5sum: 913d86f507ada7d8a55878137222fed1
+SHA256: 7465207538d8e2b531116c6ec09e7c97146661d2bf70a22b989ba7b29902dbb8
+SHA1: c0899fc263815e84ce3898fc6416dd51b7c6efd1
+MD5sum: becd3467b2f7ee5a5665f3217a6e5003
 Description: Header files for Linux riscv64 configuration (meta-package)
  This package depends on the architecture-specific header files for the
  latest Linux kernel riscv64 configuration.
@@ -130,29 +149,47 @@ Description: Linux kernel, version 6.12.123-r0b0
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.12.123-r0b0.
 
+Package: linux-image-6.12.124-r0b0
+Source: linux-upstream
+Version: 6.12.124-00228-gb615127bed80-80
+Architecture: riscv64
+Maintainer: user <Robert T <trebula@gmail.com>>
+Installed-Size: 42140
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-6.12.124-r0b0_6.12.124-00228-gb615127bed80-80_riscv64.deb
+Size: 17050496
+SHA256: 684525bc5ece087636a117d74bd15830f2b1277ca293495595732b3861067e6f
+SHA1: fc3aba087736356796b16c93554be361fe9f8e8e
+MD5sum: 2e02a234016745cdea753f7aab667c30
+Description: Linux kernel, version 6.12.124-r0b0
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 6.12.124-r0b0.
+
 Package: linux-image-riscv64
-Version: 6.12.123-00227-gd5a66cae3b28-78
+Version: 6.12.124-00228-gb615127bed80-80
 Architecture: riscv64
 Maintainer: Robert T <trebula@gmail.com>
 Installed-Size: 9
-Depends: linux-image-6.12.123-r0b0 (= 6.12.123-00227-gd5a66cae3b28-78)
-Provides: linux-image-generic, linux-latest-modules-6.12.123-00227-gd5a66cae3b28-78, wireguard-modules (= 1.0.0)
+Depends: linux-image-6.12.124-r0b0 (= 6.12.124-00228-gb615127bed80-80)
+Provides: linux-image-generic, linux-latest-modules-6.12.124-00228-gb615127bed80-80, wireguard-modules (= 1.0.0)
 Multi-Arch: foreign
 Homepage: https://github.com/r0b0/visionfive2-linux
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-image-riscv64/linux-image-riscv64_6.12.123-00227-gd5a66cae3b28-78_riscv64.deb
-Size: 2596
-SHA256: 2b8b64c34a3ed58b33b1c686d8cecd03dc31f25cadd12e5069b0ad959a27f6be
-SHA1: 66d4464511c55be1000384146e1a3ee036964b6b
-MD5sum: b8bc2cb041602c8776e79d2777e064fc
+Filename: pool/main/l/linux-image-riscv64/linux-image-riscv64_6.12.124-00228-gb615127bed80-80_riscv64.deb
+Size: 2592
+SHA256: 046ba3460710217f91c0ce28a9d84e95bcd71ce8c0d67e604963d87182ef1b68
+SHA1: 35030ee513decb6f563d0879cb201d537bc68883
+MD5sum: cb129183888dfdd96fe9a9f79cd55221
 Description: Linux for 64-bit RISC-V platforms (meta-package)
  This package depends on the latest Linux kernel and modules for use on
  64-bit RISC-V platforms.
 
 Package: linux-libc-dev
 Source: linux-upstream
-Version: 6.12.123-00227-gd5a66cae3b28-78
+Version: 6.12.124-00228-gb615127bed80-80
 Architecture: riscv64
 Maintainer: user <Robert T <trebula@gmail.com>>
 Installed-Size: 7065
@@ -161,11 +198,11 @@ Multi-Arch: same
 Homepage: https://www.kernel.org/
 Priority: optional
 Section: devel
-Filename: pool/main/l/linux-upstream/linux-libc-dev_6.12.123-00227-gd5a66cae3b28-78_riscv64.deb
-Size: 1369828
-SHA256: ed3831f609e8c214f32f713838501a9c5495f7ce233b21e9be16d3c3a61050ea
-SHA1: b3e1c102fbf5c5a02906b8dd3364104610f025ff
-MD5sum: bf4e423063eb935cbd08b12c03ab67f7
+Filename: pool/main/l/linux-upstream/linux-libc-dev_6.12.124-00228-gb615127bed80-80_riscv64.deb
+Size: 1369880
+SHA256: fbaca457e9819df051db00c80638f8a2fa692b60b67f8db26497ced295c0ced3
+SHA1: 81d2588f9af7a40aedbc1d06f180826e29e5f4bb
+MD5sum: eecaac53448344baf5a0edca5b2e3321
 Description: Linux support headers for userspace development
  This package provides userspaces headers from the Linux kernel.  These headers
  are used by the installed headers for GNU glibc and other system libraries.
